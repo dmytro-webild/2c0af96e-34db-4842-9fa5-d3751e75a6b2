@@ -87,7 +87,7 @@ export default function LandingPage() {
           title: "Avg. Client ROI",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -102,21 +102,21 @@ export default function LandingPage() {
           id: 1,
           title: "Social Strategy",
           description: "Holistic planning designed for long-term brand authority.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png?_wi=2",
           imageAlt: "Strategy icon",
         },
         {
           id: 2,
           title: "Content Production",
           description: "High-fidelity visual assets that define industry trends.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png?_wi=3",
           imageAlt: "Production icon",
         },
         {
           id: 3,
           title: "Growth Analytics",
           description: "Real-time insights converted into actionable performance.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-creative-team-brainstorming-in-a-brigh-1774783599791-d1bc9968.png?_wi=4",
           imageAlt: "Analytics icon",
         },
       ]}
@@ -136,7 +136,7 @@ export default function LandingPage() {
           quote: "The most professional agency we have ever worked with. Truly elite strategy.",
           name: "Sarah Johnson",
           role: "CEO",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-professional-portrait-of-a-tech-compan-1774783598745-81e42732.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-professional-portrait-of-a-tech-compan-1774783598745-81e42732.png?_wi=1",
         },
         {
           id: "2",
@@ -168,7 +168,7 @@ export default function LandingPage() {
           quote: "Working with the AgencyCore team transformed our digital presence overnight.",
           name: "Jessica Lee",
           role: "VP of Growth",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-professional-portrait-of-a-tech-compan-1774783598745-81e42732.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BcLEUHOYQdaz02JYGnYzIXYGyg/a-professional-portrait-of-a-tech-compan-1774783598745-81e42732.png?_wi=2",
         },
       ]}
       title="The Premium Standard"
